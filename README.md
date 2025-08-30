@@ -1,2 +1,2 @@
-# Prueba-Phyton01
-Proyectos del curso de github.
+# Curso PYN
+Curso de Introduccion a Phyton - R - SQL
